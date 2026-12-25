@@ -49,7 +49,7 @@ def TDMAsolver(a, b, c, d):
     nf = len(d) # number of equations
     ac, bc, cc, dc = map(np.array, (a, b, c, d)) # copy arrays
     for it in range(1, nf):
-        mc = ac[it-1]/bc[it-1]
+        mc = ac[it]/bc[it-1]
         bc[it] = bc[it] - mc*cc[it-1] 
         dc[it] = dc[it] - mc*dc[it-1]
     xc = bc
